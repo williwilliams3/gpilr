@@ -1,0 +1,15 @@
+gpytorch==1.15.1
+jax==0.8.2
+jaxlib==0.8.2
+matplotlib==3.10.8
+numpy==2.4.1
+ott-jax==0.6.0
+pandas==2.3.3
+scipy==1.17.0
+toolz==1.1.0
+torch==2.9.1
+tqdm==4.67.1
+ucimlrepo==0.0.7
+
+# Optional used for plotting simplex figures.
+mpltern==1.0.4
