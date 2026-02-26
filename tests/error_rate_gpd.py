@@ -61,7 +61,7 @@ def main() -> None:
     ax.grid(True, which="both", linestyle=":", linewidth=0.6)
     ax.legend(fontsize=16)
     fig.tight_layout()
-    plt.savefig("figs/dirichlet_error_probability.png", dpi=300)
+    plt.savefig("dirichlet_error_probability.png", dpi=300)
     # plt.show()
 
 

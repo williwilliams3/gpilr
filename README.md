@@ -31,7 +31,7 @@ Running a script writes a `metrics.json` file (including Accuracy, discrete nega
 | `silr` | Sparse  (ours) | Sparse ILR-target GP classifier | This paper |
 | `gpc_ilr` | Sparse VI (ours) | ILR-link sparse variational GP classifier | This paper |
 
-For our methods (`ilr`, `silr`), `--lam` controls the interpolation, and `--sigma-error-tol` is the value of `\varepsilon` used in the bound for `\sigma` in Proposition 1 of the paper (as implemented in the training code).
+For our methods (`ilr`, `silr`), `--lam` controls the interpolation, and `--sigma-error-tol` is the value of $\varepsilon$ (probability of misclasification) used in the bound for $\sigma$ in Proposition 1 of the paper (as implemented in the training code).
 
 ### Experiments (`--experiment`)
 
@@ -123,7 +123,7 @@ python gpilr/main.py \
 
 To reproduce the first figure shown in the paper, run the following commands
 ```bash
-python gpilr/visualization/data.py
-python gpilr/visualization/likelihood.py
-python gpilr/visualization/posterior.py
+python gpilr/scripts/visualization/data.py
+python gpilr/scripts/visualization/likelihood.py
+python gpilr/scripts/visualization/posterior.py
 ```
