@@ -1,6 +1,6 @@
 # Simplex-to-Euclidean Bijection for Conjugate and Calibrated Multiclass Gaussian Process Classification
 
-Code for the paper (*Simplex-to-Euclidean Bijection for Conjugate and Calibrated Multiclass Gaussian Process Classification*)[https://arxiv.org/pdf/2603.16621] accepted at UAI 2026.
+Code for the paper [*Simplex-to-Euclidean Bijection for Conjugate and Calibrated Multiclass Gaussian Process Classification*](https://arxiv.org/pdf/2603.16621), accepted at UAI 2026.
 
 <img src="assets/lik.001.jpeg" width="600">
 
